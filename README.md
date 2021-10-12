@@ -1,0 +1,10 @@
+- 👋 Hi, I’m Lan Shui.
+- 👀 I’m interested in data analysis and mathematical modelling.
+- 🌱 I’m currently learning Biostatistics in University of Washington.
+- 💞️ I’m looking to sharing ideas of statistical learning.
+- 📫 How to reach me: lshui@uw.edu
+
+<!---
+lanshui98/lanshui98 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+You can click the Preview link to take a look at your changes.
+--->
