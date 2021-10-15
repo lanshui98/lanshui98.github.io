@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Lan Shui.
-- 👀 I’m interested in data analysis and mathematical modelling.
+- 👀 I’m interested in clinical data analysis and mathematical modelling.
 - 🌱 I’m currently learning Biostatistics in University of Washington.
-- 💞️ I’m looking to share ideas of statistical learning.
+- 💞️ I’m looking to share ideas of biostatistical learning.
 - 📫 How to reach me: lshui@uw.edu
 
 <!---
